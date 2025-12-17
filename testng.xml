@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+
+<suite name ="SalesForceAutomation">
+<!-- 
+ <listeners>
+  <listener class-name="training.listeners.TestListeners"></listener>
+ </listeners>
+-->
+<!--
+<test name ="SFDC Login">
+<classes>
+	<class name = "training.test.LoginTest"/>
+</classes>
+</test>
+-->
+<!--  
+<test name ="UserMenu" preserve-order="true">
+<classes >
+    <class name = "training.test.UserProfileTest"/>
+	<class name = "training.test.UserSettingsTest"/>
+ 	<class name = "training.test.DevConsoleAndLogoutTest"/>
+</classes>
+</test>
+-->
+<!--
+<test name ="Accounts">
+<classes >
+    <class name = "training.test.AccountsTest"/>
+</classes>
+</test>
+-->
+<test name ="Opportunity">
+<classes >
+    <class name = "training.test.OpportunityTest"/>
+</classes>
+</test>
+
+<!--  
+<test name ="Leads">
+<classes >
+    <class name = "training.test.LeadsTest"/>
+</classes>
+</test>
+-->
+<!--  
+<test name ="Contacts">
+<classes >
+    <class name = "training.test.ContactsTest"/>
+</classes>
+</test>
+-->
+</suite>

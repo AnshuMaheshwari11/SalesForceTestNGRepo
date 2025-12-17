@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results total="5" passed="5" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-12-17T20:39:41Z" name="SalesForceAutomation" finished-at="2025-12-17T20:41:27Z" duration-ms="106129">
+    <groups>
+    </groups>
+    <test started-at="2025-12-17T20:39:41Z" name="Opportunity" finished-at="2025-12-17T20:41:27Z" duration-ms="106129">
+      <class name="training.test.OpportunityTest">
+        <test-method is-config="true" signature="loginSetup()[pri:0, instance:training.test.OpportunityTest@233fe9b6]" started-at="2025-12-17T12:39:41Z" name="loginSetup" finished-at="2025-12-17T12:40:50Z" duration-ms="68821" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginSetup -->
+        <test-method is-config="true" signature="TC15_Oppurtunity()[pri:0, instance:training.test.OpportunityTest@233fe9b6]" started-at="2025-12-17T12:40:50Z" name="TC15_Oppurtunity" finished-at="2025-12-17T12:41:04Z" duration-ms="14056" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC15_Oppurtunity -->
+        <test-method signature="TC15_ValidateOppurtunity()[pri:0, instance:training.test.OpportunityTest@233fe9b6]" started-at="2025-12-17T12:41:04Z" name="TC15_ValidateOppurtunity" finished-at="2025-12-17T12:41:05Z" duration-ms="1294" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC15_ValidateOppurtunity -->
+        <test-method is-config="true" signature="aftermethod()[pri:0, instance:training.test.OpportunityTest@233fe9b6]" started-at="2025-12-17T12:41:05Z" name="aftermethod" finished-at="2025-12-17T12:41:05Z" duration-ms="260" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- aftermethod -->
+        <test-method is-config="true" signature="TC15_Oppurtunity()[pri:0, instance:training.test.OpportunityTest@233fe9b6]" started-at="2025-12-17T12:41:05Z" name="TC15_Oppurtunity" finished-at="2025-12-17T12:41:07Z" duration-ms="1579" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC15_Oppurtunity -->
+        <test-method signature="TC16_createNewOpportunity()[pri:0, instance:training.test.OpportunityTest@233fe9b6]" started-at="2025-12-17T12:41:07Z" name="TC16_createNewOpportunity" finished-at="2025-12-17T12:41:16Z" duration-ms="9180" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC16_createNewOpportunity -->
+        <test-method is-config="true" signature="aftermethod()[pri:0, instance:training.test.OpportunityTest@233fe9b6]" started-at="2025-12-17T12:41:16Z" name="aftermethod" finished-at="2025-12-17T12:41:16Z" duration-ms="284" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- aftermethod -->
+        <test-method is-config="true" signature="TC15_Oppurtunity()[pri:0, instance:training.test.OpportunityTest@233fe9b6]" started-at="2025-12-17T12:41:16Z" name="TC15_Oppurtunity" finished-at="2025-12-17T12:41:17Z" duration-ms="601" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC15_Oppurtunity -->
+        <test-method signature="TC17_createOptyPipilineReport()[pri:0, instance:training.test.OpportunityTest@233fe9b6]" started-at="2025-12-17T12:41:17Z" name="TC17_createOptyPipilineReport" finished-at="2025-12-17T12:41:21Z" duration-ms="4125" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC17_createOptyPipilineReport -->
+        <test-method is-config="true" signature="aftermethod()[pri:0, instance:training.test.OpportunityTest@233fe9b6]" started-at="2025-12-17T12:41:21Z" name="aftermethod" finished-at="2025-12-17T12:41:22Z" duration-ms="360" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- aftermethod -->
+        <test-method is-config="true" signature="TC15_Oppurtunity()[pri:0, instance:training.test.OpportunityTest@233fe9b6]" started-at="2025-12-17T12:41:22Z" name="TC15_Oppurtunity" finished-at="2025-12-17T12:41:22Z" duration-ms="765" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC15_Oppurtunity -->
+        <test-method signature="TC18_createStuckOptyReport()[pri:0, instance:training.test.OpportunityTest@233fe9b6]" started-at="2025-12-17T12:41:22Z" name="TC18_createStuckOptyReport" finished-at="2025-12-17T12:41:24Z" duration-ms="1613" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC18_createStuckOptyReport -->
+        <test-method is-config="true" signature="aftermethod()[pri:0, instance:training.test.OpportunityTest@233fe9b6]" started-at="2025-12-17T12:41:24Z" name="aftermethod" finished-at="2025-12-17T12:41:24Z" duration-ms="208" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- aftermethod -->
+        <test-method is-config="true" signature="TC15_Oppurtunity()[pri:0, instance:training.test.OpportunityTest@233fe9b6]" started-at="2025-12-17T12:41:24Z" name="TC15_Oppurtunity" finished-at="2025-12-17T12:41:25Z" duration-ms="804" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC15_Oppurtunity -->
+        <test-method signature="TC19_createQuarterlySummaryReport()[pri:0, instance:training.test.OpportunityTest@233fe9b6]" started-at="2025-12-17T12:41:25Z" name="TC19_createQuarterlySummaryReport" finished-at="2025-12-17T12:41:27Z" duration-ms="1791" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC19_createQuarterlySummaryReport -->
+        <test-method is-config="true" signature="aftermethod()[pri:0, instance:training.test.OpportunityTest@233fe9b6]" started-at="2025-12-17T12:41:27Z" name="aftermethod" finished-at="2025-12-17T12:41:27Z" duration-ms="197" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- aftermethod -->
+        <test-method is-config="true" signature="ExitBrowser()[pri:0, instance:training.test.OpportunityTest@233fe9b6]" started-at="2025-12-17T12:41:27Z" name="ExitBrowser" finished-at="2025-12-17T12:41:27Z" duration-ms="162" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ExitBrowser -->
+      </class> <!-- training.test.OpportunityTest -->
+    </test> <!-- Opportunity -->
+  </suite> <!-- SalesForceAutomation -->
+</testng-results>
